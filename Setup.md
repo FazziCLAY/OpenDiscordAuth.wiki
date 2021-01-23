@@ -1,1 +1,2 @@
-Welcome to the OpenDiscordAuth wiki!
+# Setup plugin and bot.
+
